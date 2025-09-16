@@ -1,0 +1,134 @@
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #f4f4f4;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    margin: 0;
+    padding: 20px;
+    box-sizing: border-box;
+}
+
+.timetable-container {
+    width: 100%;
+    max-width: 1800px;
+    overflow-x: auto; 
+    background-color: #fff;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+}
+
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    text-align: center;
+    font-size: 0.9em;
+}
+
+caption {
+    font-size: 1.8em;
+    font-weight: bold;
+    margin-bottom: 20px;
+    color: #333;
+    text-align: center;
+}
+
+
+thead th {
+    background-color: #e0e0e0;
+    font-weight: bold;
+    font-size: 1.1em;
+    padding: 10px 5px;
+    border: 1px solid #ccc;
+    color: #333;
+    text-align: center; 
+}
+
+.header-corner {
+    background-color: #d0d0d0;
+    width: 80px; 
+    border: 1px solid #ccc;
+}
+
+
+.lunch-header {
+    background-color: #cce5ff; 
+    color: #004085;
+}
+
+/* Table Body Styles */
+tbody th {
+    background-color: #f0f0f0;
+    font-weight: bold;
+    color: #555;
+    border: 1px solid #ccc;
+    padding: 10px 5px;
+    width: 80px;
+}
+
+tbody td {
+    padding: 10px 5px;
+    border: 1px solid #ccc;
+    vertical-align: middle; 
+    font-size: 0.95em;
+    color: #444;
+    text-align: center; 
+}
+
+.break {
+    background-color: #cce5ff; 
+    font-weight: bold;
+    color: #004085;
+}
+
+.lunch-cell {
+    background-color: #f0f8ff; 
+    color: #004085;
+}
+
+.end-activity {
+    background-color: #d4edda;
+    font-weight: bold;
+    color: #155724;
+}
+
+.day-header {
+    font-size: 1.2em;
+    color: #333;
+}
+
+thead th[colspan="2"] {
+    width: calc(100% / 17 * 2); 
+    min-width: 80px; 
+}
+
+
+.header-corner {
+    width: 70px; 
+    min-width: 70px;
+}
+
+thead th.header-corner:last-child {
+    width: 100px;
+    min-width: 100px;
+}
+tbody th {
+    width: 70px;
+    min-width: 70px;
+}
+
+.end-activity {
+    width: 100px;
+    min-width: 100px;
+}
+
+
+th[scope="col"]::after {
+    content: ''; 
+}
+th[scope="row"]::after {
+    content: '';
+}
